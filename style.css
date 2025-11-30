@@ -254,12 +254,12 @@ form div {
     to {opacity: 1;}
 }
 
-.hero-heading, .hero-text, .hero form {
+.hero-heading, .hero-text, .hero form, .blog-hero-heading {
     opacity: 0;
     animation: appear 2s ease-out forwards;
 }
 
-.hero-heading{animation-delay: 0.8s;}
+.hero-heading, .blog-hero-heading{animation-delay: 0.8s;}
 .hero-text {animation-delay: 1.8s;}
 .hero form {animation-delay: 2.5s;}
 
